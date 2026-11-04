@@ -1,0 +1,15 @@
+{
+  "name": "metermonitor",
+  "version": "1.1.0",
+  "description": "Smart Meter Analytics & Automated Billing Dashboard (PST_PD_022)",
+  "type": "module",
+  "scripts": {
+    "build": "npx esbuild js/app.js --bundle --outfile=js/bundle.js --format=iife",
+    "test": "node tests/nodeTestRunner.mjs",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
+
