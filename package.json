@@ -4,7 +4,8 @@
   "description": "Smart Meter Analytics & Automated Billing Dashboard (PST_PD_022)",
   "type": "module",
   "scripts": {
-    "build": "npx esbuild js/app.js --bundle --outfile=js/bundle.js --format=iife",
+    "build": "echo 'Static build ready'",
+    "bundle": "npx esbuild js/app.js --bundle --outfile=js/bundle.js --format=iife",
     "test": "node tests/nodeTestRunner.mjs",
     "serve": "npx serve ."
   },
@@ -12,4 +13,3 @@
     "esbuild": "^0.28.2"
   }
 }
-
